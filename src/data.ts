@@ -4,7 +4,7 @@ export const CHANNELS_DATA: Channel[] = [
   // Dutch channels (NL)
   { id: "npo-1", name: "NPO 1 UHD", category: "NL", playingNow: "NOS Journaal - Live", quality: "4K", logoColor: "bg-red-600" },
   { id: "npo-2", name: "NPO 2 HD", category: "NL", playingNow: "Tegenlicht", quality: "FHD", logoColor: "bg-orange-500" },
-  { id: "npo-3", name: "NPO 3 HD", category: "NL", playingNow: "Keuringsdienst van Waarde", quality: "FHD", logoColor: "bg-green-600" },
+  { id: "npo-3", name: "NPO 3 HD", category: "NL", playingNow: "Keuringsdienst van Waarde", quality: "FHD", logoColor: "bg-blue-600" },
   { id: "rtl-4", name: "RTL 4 UHD", category: "NL", playingNow: "B&B Vol Liefde", quality: "4K", logoColor: "bg-blue-600" },
   { id: "rtl-5", name: "RTL 5 HD", category: "NL", playingNow: "112 Vandaag", quality: "FHD", logoColor: "bg-indigo-600" },
   { id: "rtl-7", name: "RTL 7 HD", category: "NL", playingNow: "Darts World Championship Live", quality: "FHD", logoColor: "bg-yellow-600" },

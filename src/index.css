@@ -5,23 +5,23 @@
   --font-display: "DynaPuff", cursive;
   --font-mono: "Sour Gummy", cursive;
 
-  --color-primary-50: #f0fdf4;
-  --color-primary-100: #dcfce7;
-  --color-primary-500: #22c55e;
-  --color-primary-600: #16a34a;
-  --color-primary-700: #15803d;
+  --color-primary-50: #eff6ff;
+  --color-primary-100: #dbeafe;
+  --color-primary-500: #3b82f6;
+  --color-primary-600: #2563eb;
+  --color-primary-700: #1d4ed8;
 
   --color-dark-bg: #ffffff;
-  --color-dark-surface: #f0fdf4;
-  --color-dark-card: #f0fdf4;
+  --color-dark-surface: #eff6ff;
+  --color-dark-card: #eff6ff;
 }
 
 @layer utilities {
   .text-glow-cyan {
-    text-shadow: 0 0 12px rgba(22,163,74,0.15);
+    text-shadow: 0 0 12px rgba(37,99,235,0.15);
   }
   .bg-glow-cyan {
-    box-shadow: 0 0 25px rgba(22,163,74,0.10);
+    box-shadow: 0 0 25px rgba(37,99,235,0.10);
   }
 }
 
@@ -31,14 +31,14 @@
   height: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #f0fdf4;
+  background: #eff6ff;
 }
 ::-webkit-scrollbar-thumb {
-  background: #bbf7d0;
+  background: #bfdbfe;
   border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #86efac;
+  background: #93c5fd;
 }
 
 /* Animations */
